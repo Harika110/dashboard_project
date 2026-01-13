@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard UI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="icon-bar">
+      <div class="icon active">🏠</div>
+      <div class="icon">⭐</div>
+      <div class="icon">🕒</div>
+      <div class="icon">📄</div>
+      <div class="icon">🔗</div>
+      <div class="icon">✏️</div>
+      <div class="icon bottom">⚙️</div>
+    </div>
+
+    <div class="menu">
+      <h3>Codename.com</h3>
+
+      <p class="section-title">Sales list</p>
+      <p class="menu-item">Goals</p>
+      <p class="menu-item active">Dashboard</p>
+
+      <p class="section-title">Codename</p>
+      <ul class="tree">
+        <li>Shared with me</li>
+        <li>Cargo2go</li>
+        <li>Cloudz3r</li>
+        <li>Idioma</li>
+        <li>Syllables</li>
+        <li>x-0b</li>
+      </ul>
+
+      <p class="section-title">Reports</p>
+      <ul class="tree">
+        <li>Deals by user</li>
+        <li>Deal duration</li>
+      </ul>
+
+      <p class="section-title">My reports</p>
+      <ul class="tree">
+        <li>Emails received</li>
+        <li class="highlight">New report</li>
+      </ul>
+
+      <p class="manage">Manage folders</p>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <header class="top-header">
+      <input type="text" placeholder="Try searching 'insights'" />
+      <div class="header-actions">
+        <div class="avatar">A</div>
+        <div class="avatar">E</div>
+        <div class="avatar">M</div>
+        <button class="icon-btn">+</button>
+      </div>
+    </header>
+
+    <!-- REVENUE -->
+    <section class="revenue">
+      <h1>New report</h1>
+
+      <div class="revenue-top">
+        <div>
+          <p class="label">Revenue</p>
+          <h2>$528,976.82</h2>
+          <span class="badge down">▼ 7.9%</span>
+        </div>
+
+        <div class="stats">
+          <div class="card"><p>Top sales</p><h3>72</h3></div>
+          <div class="card dark"><p>Best deal</p><h3>$42,300</h3></div>
+          <div class="card"><p>Deals</p><h3>256</h3></div>
+          <div class="card"><p>Win rate</p><h3>44%</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARTS -->
+    <section class="charts">
+      <div class="chart-card">
+        <h3>Platform Revenue</h3>
+        <div class="bars">
+          <span style="height:40%"></span>
+          <span style="height:70%"></span>
+          <span style="height:55%"></span>
+          <span style="height:80%"></span>
+          <span style="height:60%"></span>
+        </div>
+      </div>
+
+      <div class="chart-card">
+        <h3>Sales Dynamics</h3>
+        <div class="line"></div>
+      </div>
+    </section>
+
+    <!-- TABLE -->
+    <section class="table-section">
+      <h3>Sales Performance</h3>
+
+      <div class="table">
+        <div class="row header">
+          <span>User</span>
+          <span>Revenue</span>
+          <span>Leads</span>
+          <span>KPI</span>
+          <span>Win rate</span>
+        </div>
+
+        <div class="row">
+          <span>Armin A.</span>
+          <span>$209,633</span>
+          <span>41</span>
+          <span>0.84</span>
+          <span>31%</span>
+        </div>
+
+        <div class="row">
+          <span>Mikasa A.</span>
+          <span>$156,841</span>
+          <span>54</span>
+          <span>0.89</span>
+          <span>39%</span>
+        </div>
+
+        <div class="row">
+          <span>Eren Y.</span>
+          <span>$117,115</span>
+          <span>22</span>
+          <span>0.79</span>
+          <span>32%</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>
